@@ -943,9 +943,9 @@ body {
     }
 }
 
-/* Preprint links share the existing publication typography. */
-#preprints .news-title a { color: inherit; text-decoration: none; }
-#preprints .news-title a:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+/* News and preprint links share the existing publication typography. */
+#news .news-title a, #preprints .news-title a { color: inherit; text-decoration: none; }
+#news .news-title a:hover, #preprints .news-title a:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
 #preprints .pub-cta { margin-top: 24px; }
 .nav-links { gap: 20px; }
 @media (min-width: 769px) and (max-width: 900px) {
